@@ -1,10 +1,10 @@
 [[OpenVDB]]
 arch = "aarch64"
-git-tree-sha1 = "b0ef86d3fc1c5246e4d1bcc991c4b29436ee6551"
+git-tree-sha1 = "4d622a7edf4d4b4afbdaaad5b4f9b37b00b08cc0"
 os = "macos"
 
     [[OpenVDB.download]]
-    sha256 = "1036d6ecd224894572a8c02ffbbc35614ab7f33a28fd65b24f89a24319c15722"
+    sha256 = "1d50f5f7498910f08398aa4295a9251ea20ea0c1bb96a134b1a6fdb87ba9b86b"
     url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.aarch64-apple-darwin.tar.gz"
 [[OpenVDB]]
 arch = "aarch64"
@@ -26,14 +26,6 @@ os = "linux"
     [[OpenVDB.download]]
     sha256 = "a919c6e55df0948c7c3c67c34d0916719329512986d4b85ca77380aec083e0fa"
     url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.aarch64-linux-musl-cxx11.tar.gz"
-[[OpenVDB]]
-arch = "aarch64"
-git-tree-sha1 = "920b1d5afa993bf81c93f6cce4f363bccd758988"
-os = "freebsd"
-
-    [[OpenVDB.download]]
-    sha256 = "ec9653eb285fc1d0c0d7644327a9c618103cdadb625ff5c8b82189c4fc4b3e3d"
-    url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.aarch64-unknown-freebsd.tar.gz"
 [[OpenVDB]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -57,30 +49,20 @@ os = "linux"
 [[OpenVDB]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "064c22446c17b29ccffd42ff91c06e29c05a1c4a"
+git-tree-sha1 = "60950550316b73c3187f57ddddd823bf11347ce2"
 libc = "glibc"
 os = "linux"
 
     [[OpenVDB.download]]
-    sha256 = "81223c8537422a4f1a125e89ddc6ff70ef8761b2384c6bbc9e435e81f1a63400"
+    sha256 = "7b194cd64dfacf6038c68c814cb9ec1e7c960baad5621ca6fd79681283b99104"
     url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[OpenVDB]]
-arch = "riscv64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "efee097fb36a9ecb4811cf309eb148220bf03347"
-libc = "glibc"
-os = "linux"
-
-    [[OpenVDB.download]]
-    sha256 = "5b07a5240f0d69fa27f7f3e5df536be046cf80b0852dbc94c2d6cc7131cbb8ca"
-    url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.riscv64-linux-gnu-cxx11.tar.gz"
-[[OpenVDB]]
 arch = "x86_64"
-git-tree-sha1 = "c7ede74c04d6d7f2a423567c3cccbfc7a14b5725"
+git-tree-sha1 = "c88d04da5eecd067886abd34c73423c37a397147"
 os = "macos"
 
     [[OpenVDB.download]]
-    sha256 = "755a04935e6919e84bd4aa3750022c50946c74d5119519fa49ad74757d2d5c69"
+    sha256 = "839d8b55ea38f560f9f6eca2eaceb914e84d32bfc010526419574460599611e8"
     url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.x86_64-apple-darwin.tar.gz"
 [[OpenVDB]]
 arch = "x86_64"
@@ -113,9 +95,9 @@ os = "freebsd"
 [[OpenVDB]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6f0fb4cce6d92e0e57744df042265bfde28e72a3"
+git-tree-sha1 = "16890f730a6f58756e0a3f75b29368fe2c473b43"
 os = "windows"
 
     [[OpenVDB.download]]
-    sha256 = "abb16c3df7b813c105abd33631d64c476f72827f3d9ead97efd112d20260309e"
+    sha256 = "cf474fbb032cac5cdc658fe902af13e1d414f20a31912ff7b01e7fa4c9b6b6d1"
     url = "https://github.com/JuliaBinaryWrappers/OpenVDB_jll.jl/releases/download/OpenVDB-v13.0.0+0/OpenVDB.v13.0.0.x86_64-w64-mingw32-cxx11.tar.gz"

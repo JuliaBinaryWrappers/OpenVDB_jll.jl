@@ -14,9 +14,10 @@ boost_jll = "28df3c45-c428-5900-9ff8-a3135698ca75"
 
 [compat]
 JLLWrappers = "1.7.0"
-julia = "1.6"
+julia = "1.10"
 oneTBB_jll = "2022.3"
-Zlib_jll = "1.3.2"
+CompilerSupportLibraries_jll = "1.0.5"
+Zlib_jll = "1.2.13"
 Blosc_jll = "1.21.7"
 Libdl = "< 0.0.1, 1"
 Artifacts = "< 0.0.1, 1"
